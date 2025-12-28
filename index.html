@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="todo-card">
+        <div class="header">
+            <h2>To-Do List</h2>
+            <button class="export-btn">Export to Excel</button>
+        </div>
+
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Add a new task...">
+            <button class="add-btn" onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="taskList">
+            <li>
+                Learn Ajax
+                <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+            </li>
+            <li>
+                Watch JavaScript Tutorial
+                <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+            </li>
+            <li>
+                Read Documents
+                <button class="delete-btn" onclick="deleteTask(this)">Delete</button>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
